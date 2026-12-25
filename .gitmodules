@@ -1,0 +1,6 @@
+[submodule "emuthree"]
+        path = emuthree
+        url = https://github.com/rf2222222/emuThreeDS.git
+[submodule "cmake/zstd"]
+	path = cmake/zstd
+	url = https://github.com/facebook/zstd.git
