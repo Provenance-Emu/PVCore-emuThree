@@ -852,7 +852,7 @@ let binaries: [Target] = binaryNames.map { name in
 let vendors = Target.binaryTarget(name: "PVEmuThreeVendors", path: "SwiftPM/Vendors/PVEmuThreeVendors.xcframework")
 let package = Package(
     name: "PVEmuThree",
-    platforms: [.iOS(.v17), .tvOS(.v17)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macOS(.v14)],
     products: [.library(name: "PVEmuThree-Dynamic", type: .dynamic, targets: ["PVEmuThree"])],
     dependencies: dependencies,
     targets: [core, bridge, engine, crypto, vendors] + binaries,
